@@ -1,13 +1,13 @@
 class Periphery < Formula
   desc "Agent to connect with Komodo Core"
   homepage "https://komo.do"
-  version "2.3.4"
+  version "2.4.0"
   license "GPL-V3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/periphery-apple"
-      sha256 "20f66f9ac8302878f44843068ce3e32f60ea40fa8430b80a24d3e7c4b9b69a90"
+      sha256 "2f6227255d139baf86e9fa9edb9c719627aea54be80b08b1e32ef782ac542ff3"
     end
 
     on_intel do
@@ -18,12 +18,12 @@ class Periphery < Formula
   on_linux do
     on_arm do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/periphery-aarch64"
-      sha256 "f49dc4cfab0046563cab9d7f3910e92e083f7742161a8b877bd60e2e74550feb"
+      sha256 "a16afafc8887c0cc7066a13658bcda4bd45e6b20f5055be4266e9845bcc232c8"
     end
 
     on_intel do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/periphery-x86_64"
-      sha256 "46d50313970aea59d293bbe237648f4becea74e8abc2f30f1bb62b73456fc72e"
+      sha256 "ff36cbf8310cdb2497c57189eaa445b3830a0a82580881c41d74b037a4baf369"
     end
   end
 

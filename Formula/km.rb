@@ -1,13 +1,13 @@
 class Km < Formula
   desc "Cli to interact with Komodo Core"
   homepage "https://komo.do"
-  version "2.3.4"
+  version "2.4.0"
   license "GPL-V3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/km-apple"
-      sha256 "d14889dc4e3a0a5dbd90e310b1302d31dc1d91379f6d3ed45b9a27b103cfc8fc"
+      sha256 "e75f32c76b35877702907ad8b3c9e981a39f4e02469e1fe6346f2ac25068a920"
     end
 
     on_intel do
@@ -18,12 +18,12 @@ class Km < Formula
   on_linux do
     on_arm do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/km-aarch64"
-      sha256 "8337e3860e2417df88a401ccdfe376a5dabd92532de6c408e1f8c00439c0365c"
+      sha256 "52d58b90eca554e3eb82232d5029188260feda74ffa015729ea5701afa2db4c8"
     end
 
     on_intel do
       url "https://github.com/moghtech/komodo/releases/download/v#{version}/km-x86_64"
-      sha256 "cdf4efb4f0f2f36212b18edd0ad98fead4d04d19e5a3edbfb0de8c4c9d4f6435"
+      sha256 "f6d3309059d041df7a218ca20e5e27824784e8dfe4be79f0a493bad1180f3919"
     end
   end
 
